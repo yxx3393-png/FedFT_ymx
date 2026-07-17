@@ -1,6 +1,6 @@
-# FedFT_GC
+# FedFT
 
-FedFT_GC 是一个基于 [FedLab](https://github.com/SMILELab-FL/FedLab) 二次开发的联邦学习实验项目。项目保留了 FedLab 原有的核心通信、客户端/服务端管理、数据划分和算法组件，并在此基础上加入了面向个性化联邦学习的 LoRA 微调、特征增强数据集和全局/本地双模型更新流程。
+FedFT 是一个基于 [FedLab](https://github.com/SMILELab-FL/FedLab) 二次开发的联邦学习实验项目。项目保留了 FedLab 原有的核心通信、客户端/服务端管理、数据划分和算法组件，并在此基础上加入了面向个性化联邦学习的 LoRA 微调、特征增强数据集和全局/本地双模型更新流程。
 
 ## 主要内容
 
